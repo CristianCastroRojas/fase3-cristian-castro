@@ -3,7 +3,7 @@
 # ============================
 
 
-class GestorAfiliados:
+class GestionAfiliados:
     """
     Clase encargada de gestionar las estructuras de datos:
     Pila, Cola y Lista para el sistema de afiliados.
