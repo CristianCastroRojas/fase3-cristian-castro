@@ -1,0 +1,3 @@
+# Este proyecto no requiere la instalación de dependencias externas.
+# Todas las interfaces (tkinter) y módulos internos (datetime, os, sys)
+# pertenecen a la biblioteca estándar de Python (Standard Library).
